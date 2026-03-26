@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Leaflet styles */
+.leaflet-container {
+  height: 100%;
+  width: 100%;
+  z-index: 1;
+}
+
+.leaflet-control {
+  z-index: 0;
+}
+
+/* Fix map tiles */
+.leaflet-tile {
+  filter: inherit !important;
+}
